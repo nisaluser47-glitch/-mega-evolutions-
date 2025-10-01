@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédex – Mega Gengar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+   <center>
+    <img src="https://mega.pokemon.com/images/localized/en-us/mega-logo.webp"><alt="The Pokémon Company" class="w-full h-24 object-cover"/>
+	<center/>
+  </header>
+</head>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(to bottom, #000428, #004e92);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .pokedex-wrapper {
+      max-width: 800px;
+      padding: 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #00f0ff;
+      padding-bottom: 0.5rem;
+    }
+
+    .nav-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 2rem;
+      background: #ff3300;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 0 10px #ff3300;
+    }
+
+    .nav-left {
+      left: 0;
+    }
+
+    .nav-right {
+      right: 0;
+    }
+
+    .circle-frame {
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      border: 5px solid #00f0ff;
+      margin: 0 auto 1rem;
+      overflow: hidden;
+      box-shadow: 0 0 20px #00f0ff;
+    }
+
+    .circle-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .entry-number {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .type-weakness {
+      margin: 1rem 0;
+    }
+
+    .type, .weakness {
+      background: #ff6600;
+      padding: 0.5rem 1rem;
+      border-radius: 10px;
+      margin: 0.3rem;
+      display: inline-block;
+      font-weight: bold;
+      box-shadow: 0 0 10px #ff6600;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+      text-align: left;
+      justify-items: center;
+    }
+
+    .stat-item {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.5rem 1rem;
+      border-radius: 10px;
+      border-left: 4px solid #00f0ff;
+      width: 100%;
+    }
+
+    .stat-item strong {
+      display: block;
+      color: #00f0ff;
+      margin-bottom: 0.3rem;
+    }
+
+    .e-blade {
+      margin-top: 2rem;
+      background: #00f0ff;
+      color: #000;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 0 10px #00f0ff;
+    }
+
+    .footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pokedex-wrapper">
+    <div class="title"></div>
+  
+<!-- Template for each Mega Pokémon -->
+
+<!-- Mega Venusaur -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/venusaur-mega.jpg" alt="Mega Venusaur">
+</div>
+<div class="entry-number">#0167 Mega Venusaur</div>
+<div class="type-weakness">
+  <div class="type">Type:Grass/Poison</div>
+  <div class="weakness">Weaknesses:Fire,Flying,Psychic,Ice</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'10"</div>
+  <div class="stat-item"><strong>Weight</strong>342.8 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Thick Fat</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Charizard X -->
+<div class="circle-frame">
+  <img src="https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/09/mega-charizard-x.jpg?w=1200&h=900&fit=crop" alt="Mega Charizard X">
+</div>
+<div class="entry-number">#0168 Mega Charizard X</div>
+<div class="type-weakness">
+  <div class="type">Type:Fire/Dragon</div>
+  <div class="weakness">Weaknesses:Rock,Ground,Dragon</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'07"</div>
+  <div class="stat-item"><strong>Weight</strong>243.6 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Tough Claws</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Charizard Y -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/charizard-mega-y.jpg" alt="Mega Charizard Y">
+</div>
+<div class="entry-number">#0169 Mega Charizard Y</div>
+<div class="type-weakness">
+  <div class="type">Type:Fire/Flying</div>
+  <div class="weakness">Weaknesses:Rock,Water,Electric</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'07"</div>
+  <div class="stat-item"><strong>Weight</strong>221.6 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Drought</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Blastoise -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/blastoise-mega.jpg" alt="Mega Blastoise">
+</div>
+<div class="entry-number">#0170 Mega Blastoise</div>
+<div class="type-weakness">
+  <div class="type">Type:Water</div>
+  <div class="weakness">Weaknesses:Grass,Electric</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'03"</div>
+  <div class="stat-item"><strong>Weight</strong>222.9 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Mega Launcher</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Beedrill -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/beedrill-mega.jpg" alt="Mega Beedrill">
+</div>
+<div class="entry-number">#0171 Mega Beedrill</div>
+<div class="type-weakness">
+  <div class="type">Type:Bug/Poison</div>
+  <div class="weakness">Weaknesses:Fire,Flying,Psychic,Rock</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>3'11"</div>
+  <div class="stat-item"><strong>Weight</strong>89.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Adaptability</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Pidgeot -->
+<div class="circle-frame">
+  <img src="https://i.pinimg.com/736x/6d/45/4f/6d454fa9e8b2072a1e3b9786a7033e1d.jpg" alt="Mega Pidgeot">
+</div>
+<div class="entry-number">#0172 Mega Pidgeot</div>
+<div class="type-weakness">
+  <div class="type">Type:Normal/Flying</div>
+  <div class="weakness">Weaknesses:Rock,Electric,Ice</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'03"</div>
+  <div class="stat-item"><strong>Weight</strong>111.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>No Guard</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Alakazam -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/alakazam-mega.jpg" alt="Mega Alakazam">
+</div>
+<div class="entry-number">#0173 Mega Alakazam</div>
+<div class="type-weakness">
+  <div class="type">Type:Psychic</div>
+  <div class="weakness">Weaknesses:Bug,Ghost,Dark</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>3'11"</div>
+  <div class="stat-item"><strong>Weight</strong>105.8 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Trace</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Slowbro -->
+<div class="circle-frame">
+  <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2020/12/mega-slowbro.jpg?q=50&fit=crop&w=520&dpr=1.5" alt="Mega Slowbro">
+</div>
+<div class="entry-number">#0174 Mega Slowbro</div>
+<div class="type-weakness">
+  <div class="type">Type:Water/Psychic</div>
+  <div class="weakness">Weaknesses:Bug,Ghost,Dark,Electric,Grass</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'07"</div>
+  <div class="stat-item"><strong>Weight</strong>264.6 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Shell Armor</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Gengar -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/gengar-mega.jpg" alt="Mega Gengar">
+</div>
+<div class="entry-number">#0175 Mega Gengar</div>
+<div class="type-weakness">
+  <div class="type">Type:Ghost/Poison</div>
+  <div class="weakness">Weaknesses:Ghost,Dark,Ground,Psychic</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>4'11"</div>
+  <div class="stat-item"><strong>Weight</strong>89.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Shadow Tag</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Kangaskhan -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/kangaskhan-mega.jpg" alt="Mega Kangaskhan">
+</div>
+<div class="entry-number">#0176 Mega Kangaskhan</div>
+<div class="type-weakness">
+  <div class="type">Type:Normal</div>
+  <div class="weakness">Weaknesses:Fighting</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'03"</div>
+  <div class="stat-item"><strong>Weight</strong>220.5 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Parental Bond</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Pinsir -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/pinsir-mega.jpg" alt="Mega Pinsir">
+</div>
+<div class="entry-number">#0177 Mega Pinsir</div>
+<div class="type-weakness">
+  <div class="type">Type:Bug/Flying</div>
+  <div class="weakness">Weaknesses:Fire,Flying,Electric,Ice,Rock</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'07"</div>
+  <div class="stat-item"><strong>Weight</strong>130.1 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Aerilate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Gyarados -->
+<div class="circle-frame">
+  <img src="https://static.pokemonpets.com/images/monsters-images-300-300/10130-Shiny-Mega-Gyarados.webp" alt="Mega Gyarados">
+</div>
+<div class="entry-number">#0178 Mega Gyarados</div>
+<div class="type-weakness">
+  <div class="type">Type:Water/Dark</div>
+  <div class="weakness">Weaknesses:Bug,Fighting,Electric,Fairy,Grass</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>21'04"</div>
+  <div class="stat-item"><strong>Weight</strong>672.4 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Mold Breaker</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Aerodactyl -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/aerodactyl-mega.jpg" alt="Mega Aerodactyl">
+</div>
+<div class="entry-number">#0179 Mega Aerodactyl</div>
+<div class="type-weakness">
+  <div class="type">Type:Rock/Flying</div>
+  <div class="weakness">Weaknesses:Water,Electric,Ice,Rock,Steel</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'11"</div>
+  <div class="stat-item"><strong>Weight</strong>174.2 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Tough Claws</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Mewtwo X -->
+<div class="circle-frame">
+  <img src="https://staticg.sportskeeda.com/editor/2023/07/5e996-16898017689697-1920.jpg" alt="Mega Mewtwo X">
+</div>
+<div class="entry-number">#0180 Mega Mewtwo X</div>
+<div class="type-weakness">
+  <div class="type">Type:Psychic/Fighting</div>
+  <div class="weakness">Weaknesses:Ghost,Flying,Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'07"</div>
+  <div class="stat-item"><strong>Weight</strong>280.0 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Steadfast</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Mewtwo Y -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/mewtwo-mega-y.jpg" alt="Mega Mewtwo Y">
+</div>
+<div class="entry-number">#0181 Mega Mewtwo Y</div>
+<div class="type-weakness">
+  <div class="type">Type:Psychic</div>
+  <div class="weakness">Weaknesses:Bug,Ghost,Dark</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>4'11"</div>
+  <div class="stat-item"><strong>Weight</strong>72.8 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Insomnia</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Ampharos -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/ampharos-mega.jpg" alt="Mega Ampharos">
+</div>
+<div class="entry-number">#0182 Mega Ampharos</div>
+<div class="type-weakness">
+  <div class="type">Type:Electric/Dragon</div>
+  <div class="weakness">Weaknesses:Ground,Dragon,Fairy,Ice</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>4'07"</div>
+  <div class="stat-item"><strong>Weight</strong>135.6 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Mold Breaker</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Steelix -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/steelix-mega.jpg" alt="Mega Steelix">
+</div>
+<div class="entry-number">#0183 Mega Steelix</div>
+<div class="type-weakness">
+  <div class="type">Type:Steel/Ground</div>
+  <div class="weakness">Weaknesses:Water,Fire,Fighting,Ground</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>34'05"</div>
+  <div class="stat-item"><strong>Weight</strong>1631.4 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Sand Force</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Scizor -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/scizor-mega.jpg" alt="Mega Scizor">
+</div>
+<div class="entry-number">#0184 Mega Scizor</div>
+<div class="type-weakness">
+  <div class="type">Type:Bug/Steel</div>
+  <div class="weakness">Weaknesses:Fire</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'03"</div>
+  <div class="stat-item"><strong>Weight</strong>260.0 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Technician</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Heracross -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/heracross-mega.jpg" alt="Mega Heracross">
+</div>
+<div class="entry-number">#0185 Mega Heracross</div>
+<div class="type-weakness">
+  <div class="type">Type:Bug/Fighting</div>
+  <div class="weakness">Weaknesses:Fire,Flying,Psychic</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'11"</div>
+  <div class="stat-item"><strong>Weight</strong>119.0 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Skill Link</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Houndoom -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/houndoom-mega.jpg" alt="Mega Houndoom">
+</div>
+<div class="entry-number">#0186 Mega Houndoom</div>
+<div class="type-weakness">
+  <div class="type">Type:Dark/Fire</div>
+  <div class="weakness">Weaknesses:Water,Ground,Rock</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'03"</div>
+  <div class="stat-item"><strong>Weight</strong>89.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Solar Power</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Tyranitar -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/tyranitar-mega.jpg" alt="Mega Tyranitar">
+</div>
+<div class="entry-number">#0187 Mega Tyranitar</div>
+<div class="type-weakness">
+  <div class="type">Type:Rock/Dark</div>
+  <div class="weakness">Weaknesses:Fighting,Ground,Steel,Water,Grass, Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>8'02"</div>
+  <div class="stat-item"><strong>Weight</strong>282.2 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Sand Stream</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Sceptile -->
+<div class="circle-frame">
+  <img src="https://static.pokemonpets.com/images/monsters-images-300-300/8254-Mega-Sceptile.webp" alt="Mega Sceptile">
+</div>
+<div class="entry-number">#0188 Mega Sceptile</div>
+<div class="type-weakness">
+  <div class="type">Type:Grass/Dragon</div>
+  <div class="weakness">Weaknesses:Ice,Dragon,Poison,Fire,Flying,Bug</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'07"</div>
+  <div class="stat-item"><strong>Weight</strong>104.0 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Lightning Rod</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Blaziken -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/blaziken-mega.jpg" alt="Mega Blaziken">
+</div>
+<div class="entry-number">#0189 Mega Blaziken</div>
+<div class="type-weakness">
+  <div class="type">Type:Fire/Fighting</div>
+  <div class="weakness">Weaknesses:Water,Ground,Flying,Psychic</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'07"</div>
+  <div class="stat-item"><strong>Weight</strong>111.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Speed Boost</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Swampert -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/swampert-mega.jpg" alt="Mega Swampert">
+</div>
+<div class="entry-number">#0190 Mega Swampert</div>
+<div class="type-weakness">
+  <div class="type">Type:Water/Ground</div>
+  <div class="weakness">Weaknesses:Grass</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'07"</div>
+  <div class="stat-item"><strong>Weight</strong>174.2 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Swift Swim</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Gardevoir -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/gardevoir-mega.jpg" alt="Mega Gardevoir">
+</div>
+<div class="entry-number">#0191 Mega Gardevoir</div>
+<div class="type-weakness">
+  <div class="type">Type:Psychic/Fairy</div>
+  <div class="weakness">Weaknesses:Ghost,Poison,Steel</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'03"</div>
+  <div class="stat-item"><strong>Weight</strong>106.0 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Pixilate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Sableye -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/sableye-mega.jpg" alt="Mega Sableye">
+</div>
+<div class="entry-number">#0192 Mega Sableye</div>
+<div class="type-weakness">
+  <div class="type">Type:Dark/Ghost</div>
+  <div class="weakness">Weaknesses:Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>3'03"</div>
+  <div class="stat-item"><strong>Weight</strong>88.2 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Magic Bounce</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Mawile -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/mawile-mega.jpg" alt="Mega Mawile">
+</div>
+<div class="entry-number">#0193 Mega Mawile</div>
+<div class="type-weakness">
+  <div class="type">Type:Steel/Fairy</div>
+  <div class="weakness">Weaknesses:Fire,Ground</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>3'03"</div>
+  <div class="stat-item"><strong>Weight</strong>23.1 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Huge Power</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Aggron -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/aggron-mega.jpg" alt="Mega Aggron">
+</div>
+<div class="entry-number">#0194 Mega Aggron</div>
+<div class="type-weakness">
+  <div class="type">Type:Steel</div>
+  <div class="weakness">Weaknesses:Fighting,Ground</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'07"</div>
+  <div class="stat-item"><strong>Weight</strong>793.7 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Filter</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Medicham -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/medicham-mega.jpg" alt="Mega Medicham">
+</div>
+<div class="entry-number">#0195 Mega Medicham</div>
+<div class="type-weakness">
+  <div class="type">Type:Psychic/Fighting</div>
+  <div class="weakness">Weaknesses:Ghost,Flying,Dark</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>4'03"</div>
+  <div class="stat-item"><strong>Weight</strong>82.7 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Pure Power</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Manectric -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/manectric-mega.jpg" alt="Mega Manectric">
+</div>
+<div class="entry-number">#0196 Mega Manectric</div>
+<div class="type-weakness">
+  <div class="type">Type:Electric</div>
+  <div class="weakness">Weaknesses:Ground</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'07"</div>
+  <div class="stat-item"><strong>Weight</strong>97.0 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Intimidate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Banette -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/banette-mega.jpg" alt="Mega Banette">
+</div>
+<div class="entry-number">#0197 Mega Banette</div>
+<div class="type-weakness">
+  <div class="type">Type:Ghost</div>
+  <div class="weakness">Weaknesses:Ghost,Dark</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>4'03"</div>
+  <div class="stat-item"><strong>Weight</strong>51.8 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Prankster</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Absol -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/absol-mega.jpg" alt="Mega Absol">
+</div>
+<div class="entry-number">#0198 Mega Absol</div>
+<div class="type-weakness">
+  <div class="type">Type:Dark</div>
+  <div class="weakness">Weaknesses:Fighting,Fairy,Bug</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>4'03"</div>
+  <div class="stat-item"><strong>Weight</strong>111.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Magic Bounce</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'07"</div>
+  <div class="stat-item"><strong>Weight</strong>88.2 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Levitate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Diancie -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/diancie-mega.jpg" alt="Mega Diancie">
+</div>
+<div class="entry-number">#0202 Mega Diancie</div>
+<div class="type-weakness">
+  <div class="type">Type:Rock/Fairy</div>
+  <div class="weakness">Weaknesses:Steel,Water,Ground</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>4'07"</div>
+  <div class="stat-item"><strong>Weight</strong>16.5 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Magic Bounce</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+<!-- Mega Gallade -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/gallade-mega.jpg" alt="Mega Gallade">
+</div>
+<div class="entry-number">#0203 Mega Gallade</div>
+<div class="type-weakness">
+  <div class="type">Type:Psychic/Fighting</div>
+  <div class="weakness">Weaknesses:Ghost,Flying,Dark</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'03"</div>
+  <div class="stat-item"><strong>Weight</strong>104.9 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Inner Focus</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Audino -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/audino-mega.jpg" alt="Mega Audino">
+</div>
+<div class="entry-number">#0204 Mega Audino</div>
+<div class="type-weakness">
+  <div class="type">Type:Normal/Fairy</div>
+  <div class="weakness">Weaknesses:Poison,Steel</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>3'11"</div>
+  <div class="stat-item"><strong>Weight</strong>68.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Healer</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Sharpedo -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/sharpedo-mega.jpg" alt="Mega Sharpedo">
+</div>
+<div class="entry-number">#0205 Mega Sharpedo</div>
+<div class="type-weakness">
+  <div class="type">Type:Water/Dark</div>
+  <div class="weakness">Weaknesses:Fighting,Electric,Grass,Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>8'02"</div>
+  <div class="stat-item"><strong>Weight</strong>174.2 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Strong Jaw</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Camerupt -->
+<div class="circle-frame">
+  <img src="https://static.pokemonpets.com/images/monsters-images-800-800/8323-Mega-Camerupt.webp" alt="Mega Camerupt">
+</div>
+<div class="entry-number">#0206 Mega Camerupt</div>
+<div class="type-weakness">
+  <div class="type">Type:Fire/Ground</div>
+  <div class="weakness">Weaknesses:Water,Ground,Rock</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'03"</div>
+  <div class="stat-item"><strong>Weight</strong>507.1 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Sheer Force</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Altaria -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/altaria-mega.jpg" alt="Mega Altaria">
+</div>
+<div class="entry-number">#0207 Mega Altaria</div>
+<div class="type-weakness">
+  <div class="type">Type:Dragon/Fairy</div>
+  <div class="weakness">Weaknesses:Ice,Dragon,Steel,Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'03"</div>
+  <div class="stat-item"><strong>Weight</strong>48.5 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Pixilate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Salamence -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/salamence-mega.jpg" alt="Mega Salamence">
+</div>
+<div class="entry-number">#0208 Mega Salamence</div>
+<div class="type-weakness">
+  <div class="type">Type:Dragon/Flying</div>
+  <div class="weakness">Weaknesses:Ice,Dragon,Rock,Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'03"</div>
+  <div class="stat-item"><strong>Weight</strong>226.0 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Aerilate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Metagross -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/metagross-mega.jpg" alt="Mega Metagross">
+</div>
+<div class="entry-number">#0209 Mega Metagross</div>
+<div class="type-weakness">
+  <div class="type">Type:Steel/Psychic</div>
+  <div class="weakness">Weaknesses:Fire,Ground,Ghost</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'07"</div>
+  <div class="stat-item"><strong>Weight</strong>1212.5 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Tough Claws</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Latias -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/latias-mega.jpg" alt="Mega Latias">
+</div>
+<div class="entry-number">#0210 Mega Latias</div>
+<div class="type-weakness">
+  <div class="type">Type:Dragon/Psychic</div>
+  <div class="weakness">Weaknesses:Dragon,Ice,Dark,Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>5'07"</div>
+  <div class="stat-item"><strong>Weight</strong>88.2 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Levitate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+<!-- Mega Latios -->
+<div class="circle-frame">
+  <img src="https://i.pinimg.com/736x/e8/9a/b8/e89ab83e4344e31ef94fbd0f8738ff26.jpg" alt="Mega Latios">
+</div>
+<div class="entry-number">#0211 Mega Latios</div>
+<div class="type-weakness">
+  <div class="type">Type:Dragon/Psychic</div>
+  <div class="weakness">Weaknesses:Dragon,Ice,Dark,Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'07"</div>
+  <div class="stat-item"><strong>Weight</strong>132.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Levitate</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Rayquaza -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/rayquaza-mega.jpg" alt="Mega Rayquaza">
+</div>
+<div class="entry-number">#0212 Mega Rayquaza</div>
+<div class="type-weakness">
+  <div class="type">Type:Dragon/Flying</div>
+  <div class="weakness">Weaknesses:Ice,Dragon,Fairy,Rock</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>35'05"</div>
+  <div class="stat-item"><strong>Weight</strong>782.6 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Delta Stream</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Audino -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/audino-mega.jpg" alt="Mega Audino">
+</div>
+<div class="entry-number">#0214 Mega Audino</div>
+<div class="type-weakness">
+  <div class="type">Type:Normal/Fairy</div>
+  <div class="weakness">Weaknesses:Poison,Steel</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>3'11"</div>
+  <div class="stat-item"><strong>Weight</strong>68.3 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Healer</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+
+<!-- Mega Garchomp -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/garchomp-mega.jpg" alt="Mega Garchomp">
+</div>
+<div class="entry-number">#0217 Mega Garchomp</div>
+<div class="type-weakness">
+  <div class="type">Type:Dragon/Ground</div>
+  <div class="weakness">Weaknesses:Dragon,Ice,Fairy</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>7'03"</div>
+  <div class="stat-item"><strong>Weight</strong>253.5 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Sand Force</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Lucario -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/lucario-mega.jpg" alt="Mega Lucario">
+</div>
+<div class="entry-number">#0218 Mega Lucario</div>
+<div class="type-weakness">
+  <div class="type">Type:Fighting/Steel</div>
+  <div class="weakness">Weaknesses:Fire,Ground,Fighting</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>6'03"</div>
+  <div class="stat-item"><strong>Weight</strong>83.8 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Adaptability</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+<!-- Mega Abomasnow -->
+<div class="circle-frame">
+  <img src="https://img.pokemondb.net/artwork/large/abomasnow-mega.jpg" alt="Mega Abomasnow">
+</div>
+<div class="entry-number">#0219 Mega Abomasnow</div>
+<div class="type-weakness">
+  <div class="type">Type:Grass/Ice</div>
+  <div class="weakness">Weaknesses:Fire,Flying,Poison,Rock,Bug</div>
+</div>
+<div class="stats">
+  <div class="stat-item"><strong>Height</strong>8'02"</div>
+  <div class="stat-item"><strong>Weight</strong>231.5 lbs.</div>
+  <div class="stat-item"><strong>Ability</strong>Snow Warning</div>
+</div>
+<div class="footer">Status and Versions coming soon...</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
